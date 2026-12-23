@@ -24,7 +24,7 @@ The analysis will be conducted using Python, focusing on exploratory data analys
 The dataset contains information about student study habits, attendance, AI usage, sleep patterns, previous GPA and final examination scores.
 
 ## Project Status
-In Progress
+Completed
 
 ## Objectives
 To explore student behaviour and identify patterns that may help explain differences in academic performance.
